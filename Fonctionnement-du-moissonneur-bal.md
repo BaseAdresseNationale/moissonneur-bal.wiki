@@ -15,7 +15,7 @@ Les sources représentent l'**ensemble des points moissonnés**. La mise à jour
 
 Si une source n’est plus disponible entre deux mises à jour, celle-ci est indiquée comme **supprimée** `{_deleted: true}`.
 
-> Certaines sources mettant à disposition des BAL non-standard nécesites un "convertisseur" permettant de générer le fichier BAL/CSV à partir des données publiées par le producteur. Ces convertisseurs se trouve dans `/converters`.
+> Certaines sources mettant à disposition des BAL non-standard nécessitent un "convertisseur" permettant de générer le fichier BAL/CSV à partir des données publiées par le producteur. Ces convertisseurs se trouvent dans `/converters`.
 
 Une source ne sera moissonnée que si son **dernier moissonnage date de plus de 24h**.
 
@@ -43,7 +43,7 @@ Il est cependant possible de demander un **moissonnage manuellement** à conditi
     asked: true // La moissonnage a été demandé manuellement
   },
   license: 'lov2',
-  model: 'bal' // "bal" ou "custom" pour les données non-conforme nécessitant l’utilisation d'un convertisseur,
+  model: 'bal' // "bal" ou "custom" pour les données non-conformes nécessitant l’utilisation d'un convertisseur,
   organization: {
     name: 'Nom de l’organisation',
     page: 'https://www.organisation.fr/',
@@ -87,7 +87,7 @@ Ce fichier est comparé à la version précédente. Si **aucune modification** n
 Dans le cas contraire, le fichier est **validé par le [validateur-bal](https://github.com/baseAdresseNationale/validateur-bal)**.
 Si le fichier est **illisible** ou comporte un **trop grand nombre de lignes en erreur**, celui-ci est **rejeté**.
 
-> La tolérences des lignes en erreur est **+ de 5%**. En dessous de cette limite, les lignes en erreur sont **filtrées**, mais les erreurs `uniqueErrors` et le nombre de lignes concerncées `nbRowsWithErrors` sont concervées.
+> La tolérances des lignes en erreur est **+ de 5%**. En dessous de cette limite, les lignes en erreur sont **filtrées**, mais les erreurs `uniqueErrors` et le nombre de lignes concernées `nbRowsWithErrors` sont conservées.
 
 ## Révisions (revisions)
 Lorsqu’une **mise à jour est constatée** pendant l’étape d’analyse d'un nouveau fichier, les lignes qu'il contient sont **regroupées par commune**.
