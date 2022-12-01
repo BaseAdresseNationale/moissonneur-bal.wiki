@@ -2,18 +2,18 @@
 Le moissonneur a pour objectif de **récupérer les bases Adresse locales** disponibles en open data et de les **déposer** dans la Base Adresse Nationale via l'[api-depot](https://github.com/BaseAdresseNationale/api-depot).
 
 ## Fonctionnement
-Le moissonneur-bal effectu différente actions à **intervales régulières** afin de maintenir les données à jour.
+Le moissonneur-bal effectue différentes actions à **intervalles régulières** afin de maintenir les données à jour.
 - ⏱️ **Toutes les 5min**, la liste des sources est mises à jour.
 - ⏱️ **Toutes les heures**, le moissonnage automatique des sources (nouvelles et anciennes).
 - ⏱️ **Toutes les 2min**, tous les moissonnages en cours depuis plus de 30min (bloqués) sont supprimés.
-- ⏱️ **Toutes les 30sec**, les demande de moissonnages manuels sont effectués.
+- ⏱️ **Toutes les 30sec**, les demande de moissonnages manuels sont effectuées.
 
 ## Sources
-Les sources représentes l'**ensemble des points moissonnés**. La mise à jour de ces sources s'effectue de deux façons :
+Les sources représentent l'**ensemble des points moissonnés**. La mise à jour de ces sources s'effectue de deux façons :
 - Depuis le **fichier `sources.yml`** où elles sont divisées en deux parties, whitelist et blacklist.
 - Récupérées depuis **data.gouv.fr** sur les organisations vérifiées et grâce au tag `base-adresse-locale` et si le jeu de donnée n’est pas archivé.
 
-Si une source n’est plus disponible entre deux mise à jour, celle-ci est indiquée comme **supprimée** `{_deleted: true}`.
+Si une source n’est plus disponible entre deux mises à jour, celle-ci est indiquée comme **supprimée** `{_deleted: true}`.
 
 > Certaines sources mettant à disposition des BAL non-standard nécesites un "convertisseur" permettant de générer le fichier BAL/CSV à partir des données publiées par le producteur. Ces convertisseurs se trouve dans `/converters`.
 
@@ -57,8 +57,8 @@ Il est cependant possible de demander un **moissonnage manuellement** à conditi
 }
 ```
 
-## Moissonages (harvests)
-Lorsque qu’**un moissonnage est lancé** et un document `Harvest` est créé en base de donnée. Ce moissonnage correspond à la source à laquelle il est lié par sa propriétée `sourceId`.
+## Moissonnages (harvests)
+Lorsque qu’**un moissonnage est lancé** et un document `Harvest` est créé en base de donnée. Ce moissonnage correspond à la source à laquelle il est lié par sa propriété `sourceId`.
 
 ### Les statuts d'un moissonnage
 - `active` : moissonnage **en cours**
@@ -82,7 +82,7 @@ Un moissonnage va donner lieu au **téléchargement d'un fichier**. Lorsque cela
 
 > Taille maximum supporté pour un fichier : **100Mo**
 
-Ce fichier est comparé à la version précédente. Si **aucune modification** n'est constaté alors le **fichier actuel de la source est conservé**.
+Ce fichier est comparé à la version précédente. Si **aucune modification** n'est constatée alors le **fichier actuel de la source est conservé**.
 
 Dans le cas contraire, le fichier est **validé par le [validateur-bal](https://github.com/baseAdresseNationale/validateur-bal)**.
 Si le fichier est **illisible** ou comporte un **trop grand nombre de lignes en erreur**, celui-ci est **rejeté**.
