@@ -1,5 +1,5 @@
 # Moissonneur BAL
-Le moissonneur a pour objectif d’**agréger les bases Adresse locales** disponibles en open data et de les **déposer** dans la Base Adresse Nationale via l'[api-depot](https://github.com/BaseAdresseNationale/api-depot).
+Le moissonneur a pour objectif de **récupérer les bases Adresse locales** disponibles en open data et de les **déposer** dans la Base Adresse Nationale via l'[api-depot](https://github.com/BaseAdresseNationale/api-depot).
 
 ## Fonctionnement
 Le moissonneur-bal effectu différente actions à **intervales régulières** afin de maintenir les données à jour.
