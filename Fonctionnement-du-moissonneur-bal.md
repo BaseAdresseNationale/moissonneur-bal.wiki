@@ -4,7 +4,7 @@ Le moissonneur a pour objectif de **récupérer les bases Adresse locales** disp
 ## Fonctionnement
 Le moissonneur-bal effectue différentes actions à **intervalles régulières** afin de maintenir les données à jour.
 - ⏱️ **Toutes les 5min**, la liste des sources est mises à jour.
-- ⏱️ **Toutes les heures**, le moissonnage automatique des sources (nouvelles et anciennes).
+- ⏱️ **Toutes les heures**, le moissonnage automatique des sources (nouvelles et anciennes non moissonnées depuis plus de 24h).
 - ⏱️ **Toutes les 2min**, tous les moissonnages en cours depuis plus de 30min (bloqués) sont supprimés.
 - ⏱️ **Toutes les 30sec**, les demande de moissonnages manuels sont effectuées.
 
