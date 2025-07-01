@@ -6,4 +6,4 @@ Les ids PRIMARY KEY des tables sont des [ObjectId MongoDB](https://www.mongodb.c
 
 # Schema DB
 
-![postgres mes-adresses-api drawio](https://github.com/user-attachments/assets/31c5c4a9-4380-402f-8617-15a6491a5246)
+![postgres moissonneur drawio (1)](https://github.com/user-attachments/assets/36eb269b-d636-4b27-8e1e-0f21c875f8bf)
