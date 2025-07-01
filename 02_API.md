@@ -8,3 +8,5 @@ Le jeton doit être passé à l'API via l'en-tête HTTP `Authorization`.
 # Points d'accès
 
 https://plateforme-bal.adresse.data.gouv.fr/moissonneur/api
+
+> Les routes protégées sont marquées d'un petit cadena sur le swagger
